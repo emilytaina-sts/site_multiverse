@@ -1,0 +1,54 @@
+body {
+  background: radial-gradient(circle, #4307ce, #05010e);
+  background-size: cover;
+  background-attachment: fixed;
+  background-blend-mode: multiply;
+  font-family: "Syne", sans-serif;
+  color: white;
+}
+
+.contato-content {
+  padding: 30px;
+  max-width: 600px;
+  margin: 50px auto;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 15px;
+
+}
+
+.contato-content h1 {
+  font-family: "Bungee", sans-serif;
+  text-align: center;
+  color: #f7f2f2;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  background-color: #fff;
+  color: #000;
+  transition: 0.3s;
+}
+
+button[type="enviar"] {
+  background-color: #e50914;
+  border: none;
+  padding: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+
+}
+

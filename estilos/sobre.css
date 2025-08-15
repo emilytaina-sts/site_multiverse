@@ -1,0 +1,134 @@
+body {
+    background: radial-gradient(circle,#4307ce, #05010e);
+  }
+  .logo{
+      height: 80px;
+  }
+  .spider {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px; 
+  }
+  
+  .spider img {
+      width: 300px;
+      height: auto; 
+  }
+  p{
+    color: #fcf9f9;
+  }
+  h3 {
+    font-size: 24px;
+    color: #28037e;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  h1{
+    text-align: center;
+    color: #fff;
+     font-family: 'Arial Black', Gadget, sans-serif;
+  }
+  .cabecalho {
+  display: flex;
+  align-items: center;
+   justify-content: space-between;
+  padding: 20px;
+  gap: 40px;
+  }
+  .menu {
+ font-family: "Syne", sans-serif;
+  flex: 1; 
+  margin-left: 40px;
+}
+.menu ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.menu a:hover {
+  color: #70a3ee;
+}
+.spider-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.spider-conteudo {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.spider-img {
+  max-width: 300px;
+  height: auto;
+}
+
+.spider-texto {
+  max-width: 400px;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1.6;
+}
+h2{
+  font-family:"Bungee", sans-serif;
+  color: #f3eded;
+}
+
+.texto-inicio {
+    max-width: 800px;    
+    margin: 40px auto;   
+    padding: 20px;        
+    font-size: 18px;      
+    line-height: 1.6;     
+    text-align: justify;  
+    color: #faf3f3;          
+    background-color: #1e1152; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.texto-inicio h1, 
+.texto-inicio h2 {
+    text-align: center;
+    color: #dbdddf; 
+    margin-bottom: 20px;
+}
+p{
+  color: #fff;
+}
+
+.sobre-container {
+    max-width: 900px;       
+    margin: 50px auto;       
+    padding: 30px;         
+    background-color: #0f2a64;
+    border-radius: 12px;  
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
+
+.sobre-container h1 {
+    text-align: center;
+    color: #e30b17;        
+    margin-bottom: 25
+}
+.sobre-container img {
+    display: block;
+    max-width: 60%;       
+    height: auto;         
+    margin: 20px auto;   
+    border-radius: 10px;  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
